@@ -11,7 +11,7 @@ A fast search bar for Adobe After Effects, by Intrcepth. Press **Tab + Space**, 
 
 ## Install
 
-1. Close After Effects and download `CepterSearch-Setup` from [Releases](https://github.com/intercepth/CepterSearch/releases/latest).
+1. Close After Effects and download [CepterSearch-Setup.exe](https://github.com/intercepth/CepterSearch/releases/download/installer/CepterSearch-Setup.exe). It always installs the newest version.
 2. Open it, choose your After Effects versions and press **Install**.
 3. Open After Effects and press **Tab + Space**.
 
